@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversário Raryssaaa 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg,#082040,#082040);
+      overflow-x: hidden;
+      color: #fff;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -50px;
+      color: rgba(255,255,255,0.7);
+      animation: subir linear infinite;
+      font-size: 20px;
+    }
+
+    @keyframes subir {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px 100px;
+      text-align: center;
+    }
+
+    .titulo {
+      font-family: 'Great Vibes', cursive;
+      font-size: 5rem;
+      margin-top: 20px;
+      color: #fff;
+      text-shadow: 0 4px 20px rgba(255, 105, 180, 0.7);
+      animation: aparecer 1.5s ease;
+    }
+
+    .subtitulo {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      max-width: 700px;
+      color: #fff;
+      opacity: 0.95;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .video-box {
+      margin-top: 40px;
+      width: 100%;
+      max-width: 800px;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(255, 105, 180, 0.35);
+      border: 4px solid rgba(255,255,255,0.4);
+      backdrop-filter: blur(10px);
+    }
+
+    video {
+      width: 100%;
+      display: block;
+    }
+
+    .galeria {
+      margin-top: 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .foto {
+      background: rgba(255,255,255,0.15);
+      padding: 10px;
+      border-radius: 25px;
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .foto:hover {
+      transform: scale(1.04);
+    }
+
+    .foto img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 18px;
+    }
+
+    .texto {
+      margin-top: 70px;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+      padding: 35px;
+      border-radius: 30px;
+      max-width: 850px;
+      line-height: 1.9;
+      font-size: 1.1rem;
+      box-shadow: 0 10px 40px rgba(255, 105, 180, 0.25);
+    }
+
+    .texto h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .assinatura {
+      margin-top: 30px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.5rem;
+    }
+
+    .spotify {
+      margin-top: 50px;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    iframe {
+      border-radius: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .titulo {
+        font-size: 3.5rem;
+      }
+
+      .texto {
+        padding: 25px;
+        font-size: 1rem;
+      }
+
+      .texto h2 {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hearts"></div>
+
+  <div class="container">
+
+    <h1 class="titulo">Feliz Aniversário Raryssaaa💕</h1>
+
+    <p class="subtitulo">
+      Feliz aniversário, meu bem 💖
+    </p>
+     <p class="subtitulo">
+     Que essa nova fase seja repleta de novas conquistas para você.
+    </p>
+
+    
+
+    <!-- GALERIA -->
+    <div class="galeria">
+
+      <div class="foto">
+        <img src="c:\Users\Luiza\Downloads\WhatsApp Image 2026-05-08 at 18.02.18.jpeg" alt="Nossa foto">
+      </div>
+
+      <div class="foto">
+        <img src="c:\Users\Luiza\Downloads\WhatsApp Image 2026-05-08 at 18.02.22 (1).jpeg"Nossa foto">
+      </div>
+
+      <div class="foto">
+        <img src="c:\Users\Luiza\Downloads\WhatsApp Image 2026-05-08 at 18.02.23.jpeg" alt="Nossa foto">
+      </div>
+
+      <div class="foto">
+        <img src="c:\Users\Luiza\Downloads\WhatsApp Image 2026-05-08 at 18.02.22.jpeg" alt="Nossa foto">
+      </div>
+
+    </div>
+
+    <!-- TEXTO -->
+    <div class="texto">
+      <h2>Feliz aniversário, minha menina, minha irmã.💌</h2>
+
+      <p>
+       Hoje eu tentei pensar em um jeito de escrever tudo o que você significa pra mim, mas sinceramente? Não existe texto no mundo capaz de explicar o tamanho do amor, da gratidão e do carinho que eu sinto por você. Você foi, sem dúvida, a melhor coisa que me aconteceu no IFAL, e eu agradeço a Deus todos os dias por ter colocado você na minha vida no momento em que eu mais precisava de alguém como você.
+     </p>
+
+      <br>
+
+      <p>
+Você chegou na minha vida sem fazer esforço nenhum e, aos poucos, virou abrigo, paz e conforto pra mim. Nos meus piores momentos, quando eu pensei em desistir de tudo, você segurou minha mão e permaneceu ao meu lado, mesmo sem perceber o quanto isso me salvava. Você me ouviu, me acolheu, acreditou em mim quando nem eu mesma conseguia acreditar, e foi luz nos dias em que tudo parecia escuro. E eu acho que nunca vou conseguir agradecer o suficiente por tudo isso. 💖      
+    </p>  <br>
+      <p>
+Obrigada por sempre torcer por mim como se cada conquista minha também fosse sua. Obrigada por comemorar minhas vitórias, por enxugar minhas lágrimas, por me fazer rir nos dias difíceis e por transformar momentos simples em memórias que eu vou levar pra sempre comigo. Você tem uma luz tão bonita, um coração tão puro, e eu me sinto privilegiada por poder chamar você de melhor amiga.      
+      </p> <br><p>
+Saiba que eu também vou estar sempre aqui por você, em cada fase, em cada sonho, em cada dificuldade e em cada felicidade. Quero ser a pessoa que vai te lembrar todos os dias do quanto você é forte, incrível, inteligente e especial. Quero continuar vendo você crescer, conquistar o mundo e realizar tudo aquilo que sonha, porque ninguém merece mais isso do que você.
+     </p> <br> <p>
+Eu amo a forma como a nossa amizade é leve, verdadeira e cheia de amor. Amo saber que encontrei em você uma irmã que a vida me deu de presente. E, independentemente do tempo, da distância ou do que acontecer, eu pretendo levar você pro resto da minha vida, porque algumas pessoas simplesmente se tornam parte da gente… e você virou parte do meu coração.
+     </p> <br> <p>
+Hoje começa um novo ciclo na sua vida, e eu desejo que ele venha cheio de felicidade, paz, saúde, amor, sonhos realizados e momentos inesquecíveis. Que Deus continue cuidando de você, iluminando seus caminhos e fazendo você sorrir desse jeitinho lindo que ilumina tudo ao redor
+      </p><br> <p>
+        Nunca esqueça o quanto você é amada. Nunca esqueça o quanto sua existência faz diferença na minha vida. E nunca esqueça que, enquanto eu existir, você sempre terá alguém aqui torcendo, cuidando e amando você infinitamente.
+      </p>
+      <div class="assinatura">
+        Feliz aniversário, meu amor. 💓 <br>
+        Eu te amo intensivamente, infinitamente e pra sempre. 🤍
+      </div>
+    </div>
+
+    <!-- MÚSICA -->
+  <div class="spotify">
+  <iframe 
+    style="border-radius:12px"
+    src="https://open.spotify.com/embed/track/6dOtVTDdiauQNBQEDOtlAB?utm_source=generator"
+    width="100%"
+    height="152"
+    frameBorder="0"
+    allowfullscreen=""
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+  </iframe>
+</div>
+
+  </div>
+
+  <script>
+    const heartsContainer = document.querySelector('.hearts');
+
+    function criarCoracao() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤';
+
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = Math.random() * 25 + 15 + 'px';
+      heart.style.animationDuration = Math.random() * 5 + 5 + 's';
+
+      heartsContainer.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 10000);
+    }
+
+    setInterval(criarCoracao, 250);
+  </script>
+
+</body>
+</html>
